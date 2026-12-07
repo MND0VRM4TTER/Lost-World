@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lost World</string>
+    <string name="game_subtitle">ISLA PERDITA // LOST WORLD</string>
+    <string name="btn_new_expedition">ENTER ISLAND</string>
+    <string name="btn_continue">RESUME</string>
+    <string name="btn_controls_guide">ARM &amp; FIELD MANUAL</string>
+    <string name="btn_settings">EXPEDITION OPTIONS</string>
+    <string name="label_arm_mode">ARM</string>
+    <string name="label_grab">GRAB</string>
+    <string name="label_drop">DROP</string>
+    <string name="label_use_fire">USE</string>
+    <string name="label_stow">STOW</string>
+    <string name="label_glance">VITALS</string>
+    <string name="label_ammo_check">AMMO</string>
+    <string name="label_crouch">CROUCH</string>
+    <string name="label_jump">JUMP</string>
+    <string name="label_pause">PAUSE</string>
+</resources>

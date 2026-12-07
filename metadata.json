@@ -1,0 +1,6 @@
+{
+  "name": "Lost World",
+  "description": "First-person 3D prehistoric island survival shooter featuring full-scale open sectors, articulated weapon physics, and realistic dinosaurs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
